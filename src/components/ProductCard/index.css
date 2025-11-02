@@ -1,0 +1,23 @@
+
+@media screen and (max-width:576px){
+    .unOrderedList{
+        display: grid;
+        grid-template-columns:repeat(2, 1fr);
+        list-style-type: none;
+        gap:10px;
+        padding: 5px;
+        align-items: flex-start;
+    }
+}
+
+@media (min-width:577px) and (max-width:800px){
+    .unOrderedList{
+        display: grid;
+        grid-template-columns:repeat(4, 1fr);
+        list-style-type: none;
+        gap:10px;
+        padding: 5px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+}
